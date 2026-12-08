@@ -2,7 +2,7 @@
 title: "about césarine!"
 date: 2026-09-24
 hidemeta: true
-description: "headshot for Césarine Graham, Graduate Student of Physics and Planetary Sciences at the University of Central Florida."
+description: "headshot for Césarine Silver, Graduate Student of Physics and Planetary Sciences at the University of Central Florida."
 ---
 <img src="/img/headshot.jpg" alt="Césarine Graham" width="300">
 
