@@ -2,10 +2,10 @@
 title: "curriculum vita"
 date: 2026-09-24
 hidemeta: true
-description: "Curriculum Vitae for Césarine Graham, Graduate Student in Physics and Planetary Sciences at the University of Central Florida."
+description: "Curriculum Vitae for Césarine Silver, Graduate Student in Physics and Planetary Sciences at the University of Central Florida."
 ---
 
-Césarine Graham\
+Césarine Silver (formally Césarine Graham)\
 Department of Physics & Planetary Sciences\
 University of Central Florida
 
