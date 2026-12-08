@@ -1,8 +1,8 @@
 ---
 date: '2026-10-08'
-description: A list of publications by Césarine Graham.
+description: A list of publications by Césarine Silver.
 hidemeta: true
-summary: A list of publications by Césarine Graham.
+summary: A list of publications by Césarine Silver.
 title: publications
 ---
 
