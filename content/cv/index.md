@@ -10,11 +10,11 @@ Department of Physics & Planetary Sciences\
 University of Central Florida
 
 📪 <ce970069@ucf.edu>\
-💻 [cgraham.github.io](https://cesarinegraham.github.io/))
+💻 [cesarinesilver.github.io](https://cesarinesilver.github.io/))
 
 
 
-📄 full cv [(pdf)](/pdf/cgraham_cv.pdf)<br>📄 publications [(html)](/pubs/)
+📄 full cv [(pdf)](/pdf/csilver_cv.pdf)<br>📄 publications [(html)](/pubs/)
 
 ## education
 
