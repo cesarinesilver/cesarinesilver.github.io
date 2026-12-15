@@ -74,7 +74,7 @@ params:
     - name: Email
       url: mailto:ce970069@ucf.edu
     - name: Google Scholar
-      url: https://scholar.google.com/citations?view_op=view_org&hl=en&org=655088595194328060
+      url: https://scholar.google.com/citations?hl=en&user=KdrjfscAAAAJ
     - name: ORCID
       url: https://orcid.org/0009-0007-1047-8146
     - name: GitHub
