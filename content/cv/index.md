@@ -14,7 +14,7 @@ University of Central Florida
 
 
 
-📄 full cv [(pdf)](/pdf/csilver_cv.pdf) <br>📄 publications [(html)](/pubs/)
+📄 full cv [(pdf)](../../pdf/csilver_cv.pdf) <br>📄 publications [(html)](/pubs/)
 
 ## education
 
