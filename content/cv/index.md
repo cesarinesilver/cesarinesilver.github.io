@@ -29,6 +29,8 @@ University of Central Florida
 
 ## professional experience
 
+-   2026 -- Present, [HiRISE](https://www.uahirise.org/) Team Affiliate.
+
 -   2024 -- 2025, Cleanroom Laboratory Technician\
     [Astro Pak Corporation](https://astropak.com/), Titusville, FL.
 
@@ -85,3 +87,8 @@ University of Central Florida
 -   2018 -- National Academy of Future Scientists and Technologists Award of Excellence
 
 -   2013 -- [President Obama’s Education Award](https://www.naesp.org/resource/recognize-student-excellence-with-the-presidents-education-awards/)
+
+## community service
+
+-   2027 -- NASA Panel review executive secretary for the Planetary Science Enabling Facilities ROSES program.
+
